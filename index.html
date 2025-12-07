@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Bootstrap 4.5 CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.5.3/css/bootstrap.min.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="hero-title">Department</h1>
+                    <h2 class="hero-subtitle">St.Claire's  College, Kellington</h2>
+                    <p class="lead mb-4">Specialization in Data Science and Artificial Intelligence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Faculty Section -->
+    <section class="py-5" style="background: #f8f9fa;" id="faculty">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title text-center">Our Faculty</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="faculty-card">
+                        <img src="profilepic.png" alt="Faculty Member" class="faculty-img">
+                        <h4 class="faculty-name">Dr. Rajesh Kumar</h4>
+                        <p class="faculty-designation">Head of Department</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="faculty-card">
+                        <img src="profilepic.png" alt="Faculty Member" class="faculty-img">
+                        <h4 class="faculty-name">Prof. Priya Menon</h4>
+                        <p class="faculty-designation">Data Science Professor</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="faculty-card">
+                        <img src="profilepic.png" alt="Faculty Member" class="faculty-img">
+                        <h4 class="faculty-name">Dr. Arun Nair</h4>
+                        <p class="faculty-designation">AI & ML Specialist</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="faculty-card">
+                        <img src="profilepic.png" alt="Faculty Member" class="faculty-img">
+                        <h4 class="faculty-name">Prof. Meera Thomas</h4>
+                        <p class="faculty-designation">Programming Languages</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="faculty-card">
+                        <img src="profilepic.png" alt="Faculty Member" class="faculty-img">
+                        <h4 class="faculty-name">Dr. Suresh Babu</h4>
+                        <p class="faculty-designation">Database Systems</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="faculty-card">
+                        <img src="profilepic.png" alt="Faculty Member" class="faculty-img">
+                        <h4 class="faculty-name">Dr. Meera Jasmine</h4>
+                        <p class="faculty-designation">Mental Health</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title text-center">Gallery</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item" onclick="openModal('https://picsum.photos/600/400?random=1')">
+                        <img src="https://picsum.photos/400/250?random=1" alt="Gallery Image">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item" onclick="openModal('https://picsum.photos/600/400?random=2')">
+                        <img src="https://picsum.photos/400/250?random=2" alt="Gallery Image">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item" onclick="openModal('https://picsum.photos/600/400?random=3')">
+                        <img src="https://picsum.photos/400/250?random=3" alt="Gallery Image">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item" onclick="openModal('https://picsum.photos/600/400?random=4')">
+                        <img src="https://picsum.photos/400/250?random=4" alt="Gallery Image">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item" onclick="openModal('https://picsum.photos/600/400?random=5')">
+                        <img src="https://picsum.photos/400/250?random=5" alt="Gallery Image">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-item" onclick="openModal('https://picsum.photos/600/400?random=6')">
+                        <img src="https://picsum.photos/400/250?random=6" alt="Gallery Image">
+                        <div class="gallery-overlay">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="py-5" style="background: #f8f9fa;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title text-center">Events</h2>
+                </div>
+            </div>
+            
+            <!-- Event Tabs -->
+            <ul class="nav nav-tabs justify-content-center mb-4" id="eventTabs" role="tablist">
+                <li class="nav-item">
+                    <a class="nav-link active" id="ongoing-tab" data-toggle="tab" href="#ongoing" role="tab">Ongoing Events</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" id="past-tab" data-toggle="tab" href="#past" role="tab">Past Events</a>
+                </li>
+            </ul>
+
+            <!-- Event Content -->
+            <div class="tab-content" id="eventTabContent">
+                <!-- Ongoing Events -->
+                <div class="tab-pane fade show active" id="ongoing" role="tabpanel">
+                    <div class="row">
+                        <div class="col-lg-6 col-md-12">
+                            <div class="event-card">
+                                <img src="https://picsum.photos/500/200?random=7" alt="AI Workshop" class="event-image" onclick="openModal('https://picsum.photos/800/600?random=7')">
+                                <div class="event-content">
+                                    <h4 class="event-title">AI & Machine Learning Workshop</h4>
+                                    <p class="event-date"><i class="fas fa-calendar"></i> December 15-20, 2024</p>
+                                    <p>Intensive workshop on modern AI techniques and machine learning algorithms for students and professionals.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-12">
+                            <div class="event-card">
+                                <img src="https://picsum.photos/500/200?random=8" alt="Data Science Bootcamp" class="event-image" onclick="openModal('https://picsum.photos/800/600?random=8')">
+                                <div class="event-content">
+                                    <h4 class="event-title">Data Science Bootcamp</h4>
+                                    <p class="event-date"><i class="fas fa-calendar"></i> December 10-25, 2024</p>
+                                    <p>Comprehensive bootcamp covering Python, R, statistical analysis, and data visualization techniques.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Past Events -->
+                <div class="tab-pane fade" id="past" role="tabpanel">
+                    <div class="row">
+                        <div class="col-lg-6 col-md-12">
+                            <div class="event-card">
+                                <img src="https://picsum.photos/500/200?random=9" alt="Tech Symposium" class="event-image" onclick="openModal('https://picsum.photos/800/600?random=9')">
+                                <div class="event-content">
+                                    <h4 class="event-title">Annual Tech Symposium 2024</h4>
+                                    <p class="event-date"><i class="fas fa-calendar"></i> March 15-16, 2024</p>
+                                    <p>Two-day symposium featuring keynote speakers from leading tech companies and student project presentations.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-12">
+                            <div class="event-card">
+                                <img src="https://picsum.photos/500/200?random=10" alt="Coding Competition" class="event-image" onclick="openModal('https://picsum.photos/800/600?random=10')">
+                                <div class="event-content">
+                                    <h4 class="event-title">Inter-College Coding Championship</h4>
+                                    <p class="event-date"><i class="fas fa-calendar"></i> January 20, 2024</p>
+                                    <p>State-level coding competition with participants from 25+ colleges across Kerala.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-12">
+                            <div class="event-card">
+                                <img src="https://picsum.photos/500/200?random=11" alt="Industry Visit" class="event-image" onclick="openModal('https://picsum.photos/800/600?random=11')">
+                                <div class="event-content">
+                                    <h4 class="event-title">Industry Exposure Program</h4>
+                                    <p class="event-date"><i class="fas fa-calendar"></i> November 10, 2023</p>
+                                    <p>Educational visit to leading IT companies in Kochi, providing students real-world industry exposure.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-12">
+                            <div class="event-card">
+                                <img src="https://picsum.photos/500/200?random=12" alt="Research Conference" class="event-image" onclick="openModal('https://picsum.photos/800/600?random=12')">
+                                <div class="event-content">
+                                    <h4 class="event-title">Student Research Conference</h4>
+                                    <p class="event-date"><i class="fas fa-calendar"></i> September 5, 2023</p>
+                                    <p>Platform for students to present their research findings in AI, Data Science, and emerging technologies.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="image-modal" onclick="closeModal()">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="Expanded Image">
+        </div>
+    </div>
+
+    <!-- Bootstrap 4.5 JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.5.3/js/bootstrap.min.js"></script>
+
+    <script>
+        // Image Modal Functions
+        function openModal(imageSrc) {
+            document.getElementById('imageModal').style.display = 'block';
+            document.getElementById('modalImage').src = imageSrc;
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            document.getElementById('imageModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeModal();
+            }
+        });
+
+        // Smooth scrolling for Learn More button
+        document.querySelector('.btn-primary-custom').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector('.faculty-card').scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+
+        // Auto-switch to Past Events if no ongoing events
+        document.addEventListener('DOMContentLoaded', function() {
+            const ongoingEvents = document.querySelectorAll('#ongoing .event-card');
+            if (ongoingEvents.length === 0) {
+                // Switch to past events tab
+                document.querySelector('#ongoing-tab').classList.remove('active');
+                document.querySelector('#past-tab').classList.add('active');
+                document.querySelector('#ongoing').classList.remove('show', 'active');
+                document.querySelector('#past').classList.add('show', 'active');
+            }
+        });
+    </script>
+</body>
+</html>
